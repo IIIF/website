@@ -7,12 +7,12 @@
 #      link: "https://www.eventbrite.com/e/september-2025-iiif-online-training-5-day-course-tickets-1144089696079"
 #  location:
 #    label: "Online"
-- label: Practical AI Tools for Working with IIIF Images
-  time:
-    start: 2026-12-02T16:00:00Z
-    end: 2026-12-02T19:00:00Z
-  location: 
-    label: "Online"  
+#- label: Practical AI Tools for Working with IIIF Images
+#  time:
+#    start: 2026-12-02T16:00:00Z
+#    end: 2026-12-02T19:00:00Z
+#  location: 
+#    label: "Online"  
 - label: IIIF 2027 Online Meeting
   time:
     start: 2027-01-26T06:00:00Z
@@ -22,6 +22,24 @@
       link: "/event/2027/online-meeting/"
   location: 
     label: "Online"  
+- label: "IIIF London Meet-Up"
+  time:
+    start: 2027-01-28T11:00:00Z
+    end: 2027-01-28T16:15:00Z
+    links:
+    - label: More info & registration
+      link: "https://www.eventbrite.co.uk/e/2005970485722?aff=oddtdtcreator"
+  location:
+    label: "Wellcome Collection"
+  - label: "IIIF New York Meet-Up"
+  time:
+    start: 2027-01-29T18:00:00Z
+    end: 2027-01-29T21:00:00Z
+    links:
+    - label: More info & registration
+      link: "https://www.eventbrite.co.uk/e/2005971291131?aff=oddtdtcreator"
+  location:
+    label: "NYU Bobst Library"
 - label: 2027 IIIF Annual Conference & Showcase
   time:
     start: 2027-06-07T06:00:00Z
