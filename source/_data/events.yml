@@ -22,7 +22,7 @@
       link: "/event/2027/online-meeting/"
   location: 
     label: "Online"  
-- label: "IIIF London Meet-Up"
+- label: IIIF London Meet-Up
   time:
     start: 2027-01-28T11:00:00Z
     end: 2027-01-28T16:15:00Z
@@ -31,7 +31,7 @@
       link: "https://www.eventbrite.co.uk/e/2005970485722?aff=oddtdtcreator"
   location:
     label: "Wellcome Collection"
-  - label: "IIIF New York Meet-Up"
+- label: IIIF New York Meet-Up
   time:
     start: 2027-01-29T18:00:00Z
     end: 2027-01-29T21:00:00Z
