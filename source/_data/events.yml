@@ -26,7 +26,7 @@
   time:
     start: 2027-01-28T11:00:00Z
     end: 2027-01-28T16:15:00Z
-    links:
+  links:
     - label: More info & registration
       link: "https://www.eventbrite.co.uk/e/2005970485722?aff=oddtdtcreator"
   location:
@@ -35,7 +35,7 @@
   time:
     start: 2027-01-29T18:00:00Z
     end: 2027-01-29T21:00:00Z
-    links:
+  links:
     - label: More info & registration
       link: "https://www.eventbrite.co.uk/e/2005971291131?aff=oddtdtcreator"
   location:
