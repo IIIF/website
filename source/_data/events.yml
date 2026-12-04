@@ -40,6 +40,12 @@
       link: "https://www.eventbrite.co.uk/e/2005971291131?aff=oddtdtcreator"
   location:
     label: "NYU Bobst Library"
+- label: IIIF Boston Meet-Up
+  time:
+    start: 2027-01-29T15:00:00Z
+    end: 2027-01-29T21:00:00Z
+  location:
+    label: "Leventhal Map Center"
 - label: 2027 IIIF Annual Conference & Showcase
   time:
     start: 2027-06-07T06:00:00Z
