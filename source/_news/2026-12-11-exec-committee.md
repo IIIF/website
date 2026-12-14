@@ -9,7 +9,7 @@ excerpt: >
 
 ---
 
-We’re delighted to announce the results of the 2026 IIIF Consortium [Executive Committee](https://iiif.io/community/consortium/consortium_committees/#executive-committee) election. One new institution, [The Wellcome Collection,](https://wellcomecollection.org/) will join the committee to serve a 3-year term. [The J. Paul Getty Trust](https://www.getty.edu/) and [Yale University](https://www.yale.edu/) will continue their service on the Executive Committee with a 3-year terms.
+We’re delighted to announce the results of the 2026 IIIF Consortium [Executive Committee](https://iiif.io/community/consortium/consortium_committees/#executive-committee) election. One new institution, [The Wellcome Collection,](https://wellcomecollection.org/) will join the committee to serve a 3-year term. [The J. Paul Getty Trust](https://www.getty.edu/) and [Yale University](https://www.yale.edu/) will continue their service on the Executive Committee with 3-year terms.
 
 They join the following institutions in serving on the Executive Committee:
 
