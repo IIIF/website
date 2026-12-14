@@ -47,7 +47,7 @@ This event is guided by the [IIIF Code of Conduct](https://iiif.io/event/conduct
   </ul>
 </nav>
 <br/>
-<iframe id="gcal" src="https://calendar.google.com/calendar/embed?height=600&wkst=2&ctz=America%2FNew_York&dates=20270125/20270131&showPrint=0&mode=WEEK&showNav=0&title=IIIF%20Online%20Meeting%202027&showCalendars=0&src=Y185M2U3OWY2ZjRjM2UwZmY2MmQ4Y2VjMmUxMWE0MWU0NjEwOWEwN2M4NWFhNmUxNjgyYzQ5MDZlNTYzY2UwYzk3QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20&color=%23c0ca33" style="border:solid 1px #777" width="800" height="600" frameborder="0" scrolling="no"></iframe>
+<iframe id="gcal" src="https://calendar.google.com/calendar/embed?height=600&wkst=2&ctz=America%2FNew_York&dates=20270125/20270131&showPrint=0&mode=WEEK&showNav=0&title=IIIF%20Online%20Meeting%202027&showCalendars=0&src=c_65753ace5ecd5972edb348a800cbcb9ce64b640b8a6401fcbb5f2767d9aa275c%40group.calendar.google.com&color=%23c0ca33" style="border:solid 1px #777" width="800" height="600" frameborder="0" scrolling="no"></iframe>
 <br/>
 
 <div id="schedule">
