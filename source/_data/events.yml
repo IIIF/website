@@ -44,8 +44,11 @@
   time:
     start: 2027-01-29T15:00:00Z
     end: 2027-01-29T21:00:00Z
+  links:
+    - label: More info & registration
+      link: "https://www.leventhalmap.org/event/iiif-up-close-in-person/"
   location:
-    label: "Leventhal Map Center"
+    label: "Leventhal Map & Education Center"
 - label: 2027 IIIF Annual Conference & Showcase
   time:
     start: 2027-06-07T06:00:00Z
