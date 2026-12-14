@@ -1,0 +1,1307 @@
+- Block: Workshop A
+  Date: '2027-01-26'
+  Time: '10:00:00'
+  Title: 'Creating Digital Exhibitions with IIIF: From Content Curation to Digital
+    Storytelling'
+  Presenters: Cassie Ulph, University of Leeds; Paul Mollahan, Digirati
+  Abstract: 'This hands-on workshop introduces participants to the practical use of
+    IIIF for digital exhibition creation using the open-source IIIF Manifest Editor
+    and Exhibition Editor/Viewer tools. Beginning with the perspective of the University
+    of Leeds, the workshop will provide context on how digital storytelling can support
+    and enhance discovery and practical use of their Cultural Collections in exhibitions,
+    research and education use cases.
+
+
+    A concise introduction to IIIF concepts will then be provided followed by guided,
+    practical activities that enable participants to create and publish their own
+    exhibition examples.
+
+
+    Participants will learn how IIIF resources can be discovered, curated, enriched,
+    and assembled into narrative-driven exhibitions that combine images, manuscripts,
+    books, maps, audiovisual content, annotations, and interpretive content into cohesive
+    digital experiences. The workshop will demonstrate how exhibitions can be created
+    from both existing IIIF resources and newly curated content, while illustrating
+    how IIIF''s presentation model supports storytelling, interpretation, and audience
+    engagement.
+
+
+    The workshop is designed for both newcomers and experienced IIIF practitioners.
+    Participants who are new to IIIF will gain an understanding of key concepts, while
+    experienced users will have the opportunity to explore recent enhancements to
+    the Manifest Editor and Exhibition Editor, including usability improvements, expanded
+    editorial controls, and new approaches for developing digital storytelling experiences.
+
+
+    Throughout the session, participants will be encouraged to discuss their own use
+    cases and we will explore how the tools and IIIF can address these. The workshop
+    concludes with participant showcases, discussion of implementation considerations,
+    and opportunities to exchange ideas with the wider group.'
+- Block: Workshop A
+  Date: '2027-01-26'
+  Time: '10:00:00'
+  Title: 'The James Turner Problem: Annotating across collections with Clover MCP'
+  Presenters: Basia Kapolka and Mat Jordan, Northwestern University Libraries
+  Abstract: 'On May 3, 1968, Black students at Northwestern University occupied the
+    Bursar’s Office at 619 Clark Street. James Turner, a graduate student and a leader
+    of the Afro-American Student Union, was one of their spokespeople. Turner went
+    on to found the Africana Studies and Research Center at Cornell University. Photographs
+    of the takeover and the protests around it are held at Northwestern and at other
+    institutions, spread across many digitized items. In most of them, Turner is one
+    face in a crowd.
+
+
+    A project at Northwestern set out to find Turner in those photographs, both in
+    our own collections and in other institutions’ collections, then mark where he
+    stands in each image and where each photo was taken. Normally that means opening
+    one item after another, and a note made on one image stays tied to that image.
+
+
+    In this hour-long online workshop, participants will bring a desktop AI platform,
+    such as Claude or ChatGPT, and install Clover MCP in it. Using the Turner project
+    as an example, they will annotate IIIF resources live, across many items at once,
+    for a subject of their own choosing. They will find their subject in many images,
+    mark each appearance and the place it shows, and gather the annotations into an
+    Annotation Collection: a little-used but powerful IIIF resource that catalogs
+    annotations in their own right, whichever institution holds the images.
+
+
+    Clover MCP will then guide participants through publishing their collection, either
+    to a dedicated GitHub repository or as an export they can host themselves. Finally,
+    the Clover viewer will open the collection from several viewpoints, so people
+    can work directly with the curated finds. Participants will leave with a quick,
+    accurate way to annotate across IIIF resources at multiple institutions and turn
+    scattered material into a collected resource.'
+- Block: Plenary
+  Date: '2027-01-26'
+  Time: '12:00:00'
+  Title: Plenary
+  Presenters: ''
+  Abstract: ''
+- Block: Lightning Talks A
+  Date: '2027-01-26'
+  Time: '13:00:00'
+  Title: 'The MCP You Already Have: IIIF as a Ready-Made Agent Interface'
+  Presenters: Piotr Adamczyk
+  Abstract: 'Institutions are being told they need a Model Context Protocol (MCP)
+    server so that AI agents can use their collections. The V&A hosts one on its own
+    collections API; most institutions never will, and many may not need to. For institutions
+    that already run IIIF, or whose platform does, this talk asks: is the IIIF you
+    already run good enough to be your MCP server? The evidence says mostly yes, and
+    the gaps are fixable.
+
+
+    How hard is it to MCP-ify IIIF? Not very, and others have shown it. At least three
+    open-source bridges, among them IIIF_MCP and whatiiif-mcp, already turn manifests
+    and image services into agent tools, because IIIF has MCP’s moving parts: Collections
+    to list, manifests to read, Content Search to query, and an Image API that takes
+    arguments, all as open JSON. What none of them reports is whether the IIIF institutions
+    actually publish works through such a bridge, and how it compares with the alternative.
+    To measure that, I built one more: an MCP server, under a thousand lines of Python,
+    whose registry is a directory of 288 IIIF providers built from Common Crawl and
+    the IIIF guides. It follows only links it has been shown, sends one request at
+    a time per server, logs every request, and has run against 22 sites on more than
+    a dozen platforms with no per-site code.
+
+
+    Can an agent actually use it? Yes, and better than scraping web pages, its realistic
+    alternative. On ten sites and items drawn at random from the directory, each asked
+    the same three questions (when it was made, how it may be reused, what its first
+    image shows), the IIIF agent answered 28 of 30 and the scraping agent 17. IIIF
+    reached the first image of all ten items; scraping, three. Three of the ten sites
+    could not be scraped at all: two serve their pages as JavaScript applications
+    and one sits behind a bot wall, while their IIIF stayed open. The IIIF agent also
+    made fewer requests and read less than half as many tokens. Neither agent invented
+    an answer.
+
+
+    Where does it fall short? Across the 288 hosts, the reading-and-looking half of
+    the interface is nearly universal: 95% accept requests from other sites and 92%
+    serve images on demand. What an agent needs to act responsibly and stay current
+    is thin: a quarter state rights in a form software can use, 13% offer search,
+    and none link a change feed. Where reuse terms or catalogue details live only
+    on a web page, scraping wins.
+
+
+    How do we fix it? Mostly in platform defaults. Every CONTENTdm site leaves rights
+    out of its manifests, although the catalogue record it links to usually has them.
+    The Omeka Classic IIIF plugin ships a placeholder licence that 19 of 32 Omeka
+    Classic sites still publish. A few changes would upgrade every institution on
+    those platforms, for every bridge. It looks like IIIF already speaks ‘agent’;
+    it just needs to say what’s allowed.
+
+    '
+- Block: Lightning Talks A
+  Date: '2027-01-26'
+  Time: '13:07:00'
+  Title: 'IIIF and AI for data extraction still rooted in the text: The Green Books,
+    Directory Pipeline, and more'
+  Presenters: Josh Hadro
+  Abstract: "The Directory Pipeline is a suite of tools to create web-native data\
+    \ interfaces out of any IIIF-enabled digital collections item that features regular\
+    \ entry structures – e.g., city and trade directories, gazetteers, travel guides,\
+    \ etc. The tool takes IIIF manifests as inputs, runs them through a humans-in-the-loop,\
+    \ LLM-augmented set of steps, and delivers structured data and a browsable explorer.\
+    \ \n\nAs part of the tool demonstration, Josh will highlight a project that has\
+    \ gone through the pipeline, the Green Book + Other Black Travel Guide Explorer,\
+    \ which synthesizes data from eight different 20th century publications that were\
+    \ geared toward Black travelers to provide them listings of safe places to stay\
+    \ and eat in Jim Crow America. Every one of the 116,000 travel guide entries carries\
+    \ with it the image of its location on the page, rooting users in the experience\
+    \ of flipping through the print directories, and every entry links to a deep-zoom\
+    \ viewer highlighting the entry on the page using IIIF Content State. We’ll discuss\
+    \ other ways to use the Directory Pipeline and look at potential large-scale uses\
+    \ of the tool to create shared repositories of data from city directories, trade\
+    \ directories, and more.\n\nThe Green Books + Other Black Travel Guide Explorer:\
+    \ https://hadro.github.io/green-books/all-volumes\n\nThe Directory Pipeline: https://github.com/hadro/directory-pipeline/"
+- Block: Lightning Talks A
+  Date: '2027-01-26'
+  Time: '13:14:00'
+  Title: How Big Is It? Using Machine Learning to Recover Physical Dimensions from
+    IIIF Images and Metadata
+  Presenters: Minyu Huang, University of Southern California
+  Abstract: 'IIIF has made millions of cultural heritage images widely accessible.
+    Yet the images themselves rarely carry reliable information about the physical
+    size of the objects they depict. And IIIF manifests are often lossy compared with
+    institutions’ own catalog records. When manifests include dimensions, those numbers
+    are usually buried in a free-text physical description, not in machine-readable
+    fields. A published IIIF extension for physical dimensions exists, but we have
+    found little evidence of institutional adoption. This means that any IIIF viewer
+    that depends on displaying an item''s true size has to recover dimensions itself.
+
+
+    This lightning talk presents Autosizer, a machine learning pipeline to estimate
+    the physical dimensions of digitized collection items, developed at the University
+    of Southern California in collaboration with the Huntington Library. Autosizer
+    combines two pathways:
+
+
+    1. A computer vision pathway that detects calibration targets photographed alongside
+    an item. This uses the target’s known size to derive a pixel-to-centimeter ratio
+    and extrapolate it to the whole image. This works only for collections digitized
+    with targets in frame, such as the Huntington Library’s.
+
+
+    2. A natural language processing pathway parses numeric dimensions from the free-text
+    extent or physical description field in a manifest’s metadata. This makes it more
+    widely applicable across institutions.
+
+
+    Drawing on work with more than 48,000 images from the Huntington Digital Library,
+    the talk shares what we have learned about where each pathway succeeds and fails.
+    It also addresses a deceptively simple question: what does “size” mean for a digitized
+    object? It could mean the sheet, the image area, or the whole photographed frame.
+    We describe Autosizer’s immediate application in Booksnake, a free iOS app developed
+    by our research group that presents IIIF materials at life size in physical space.
+    We also describe an emerging diagnostic use for the Autosizer pipeline: When the
+    vision and language pathways disagree sharply, the disagreement can flag potential
+    errors in existing catalog metadata, supporting both auditing and enrichment.
+
+
+    We close with a practical recommendation for IIIF-compliant collections: expose
+    width and height as separate, numeric, machine-readable fields alongside the traditional
+    physical description.'
+- Block: Lightning Talks A
+  Date: '2027-01-26'
+  Time: '13:21:00'
+  Title: 'Building Provenance into IIIF Manifests: A Concept and a Proposal'
+  Presenters: Karen Shaw, Northwestern University Libraries
+  Abstract: 'After years of experiments and continual refinement, Northwestern University
+    Libraries has put into production an integrated API delivering IIIF and provenance
+    data as a foundation for its digital collections in the agentic age. Users increasingly
+    find our material through AI platforms and other interfaces that are not ours,
+    so how do they know it’s real and true? A logo isn’t good enough, and neither
+    is unstructured metadata; we need greater provenance metadata to bulwark our Manifests
+    and the rich material they contain, so researchers can trust what they find.
+
+
+    To support this, we propose a IIIF Provenance API in which Manifests and Resources
+    (images, audio, video, and more) are delivered alongside a service referencing
+    a Provenance (in our case, Coalition for Content Provenance and Authenticity,
+    or C2PA) sidecar manifest. With Northwestern’s implementation as a case in point,
+    this session shows a proposed Provenance API in action. Users interacting with
+    the material and AI agents working through MCP interfaces will see this provenance
+    information reflected in a format symbiotic with IIIF. In both cases, providers
+    continue to take ownership of and responsibility for this new exchange of knowledge.
+    To work beyond a single institution, the API needs a formalized specification
+    and cross-community collaboration to iron it out.'
+- Block: Lightning Talks A
+  Date: '2027-01-26'
+  Time: '13:28:00'
+  Title: 'From Podcast Feed to IIIF: Prototyping a Visual Archive of Filmmaker Testimony'
+  Presenters: Damien Swaby, London Met
+  Abstract: 'Filmmaking Conversations is an independently produced podcast comprising
+    nearly 300 long-form interviews with directors, cinematographers, editors, production
+    designers and other screen practitioners. This lightning talk presents an early-stage
+    experiment investigating how the International Image Interoperability Framework
+    (IIIF) could help transform material from the podcast into an accessible visual
+    research archive.
+
+    The prototype brings together selected portraits, episode information, transcripts,
+    audio extracts and contextual material through IIIF manifests and annotations.
+    It explores whether audiovisual testimony can be organised around individual practitioners,
+    productions and recurring themes rather than remaining confined to a chronological
+    podcast feed. This approach could enable researchers, students and general audiences
+    to trace connections between different creative roles, working practices and accounts
+    of screen production.
+
+
+    The presentation will discuss the practical questions encountered by an independent
+    filmmaker approaching IIIF for the first time: how to select material, obtain
+    appropriate permissions, create meaningful annotations and design a collection
+    that remains understandable to people without specialist technical knowledge.
+    It will also consider the challenges of adapting an independently produced audio
+    archive with limited resources.
+
+
+    By presenting an uncommon collection and a first-time practitioner’s perspective,
+    the project demonstrates how IIIF might make overlooked accounts of screen labour
+    more visible, searchable and reusable while preserving the distinctive voices
+    and experiences of the people behind the screen.'
+- Block: Lightning Talks A
+  Date: '2027-01-26'
+  Time: '13:35:00'
+  Title: Shimizu Corporation Open Archives
+  Presenters: Ayumi Nakanouchi and Takashi Matsumoto, Shimizu Corporation
+  Abstract: "Making corporate historical collections accessible to the public requires\
+    \ not only a suitable digital viewing environment but also interoperable data\
+    \ structures and diverse approaches to resource discovery and use.\n  Shimizu\
+    \ Corporation, which is a Japanese company in general construction business, has\
+    \ developed Shimizu Corporation Open Archives to provide access to historical\
+    \ materials collected and preserved by the company over many years. Its initial\
+    \ release includes approximately 150 nishiki-e (Japanese multicolored woodblock\
+    \ prints) dating from the late Edo to the Meiji period. Nishiki-e are valuable\
+    \ historical sources that offer multifaceted insights into not only buildings\
+    \ and urban landscapes but also the everyday lives of people and broader social\
+    \ conditions of the time.\n  This presentation introduces the technical implementation\
+    \ and practical applications of IIIF, TEI, and geospatial information in this\
+    \ digital archive. \nwww.shimzarchives.com/en"
+- Block: Lightning Talks A
+  Date: '2027-01-26'
+  Time: '13:42:00'
+  Title: 'From Detection to Collaboration: The Next Steps towards detektIIIF4'
+  Presenters: Leander Seige, seige.digital GbR
+  Abstract: 'detektIIIF is a browser extension that discovers IIIF resources while
+    users browse museum, library, and archive websites. Detected manifests can be
+    collected in workspaces and opened directly in an integrated Mirador viewer.
+
+    This lightning talk introduces the extension’s basic workflow and its aim to turn
+    personal workspaces into collaborative environments for research and teaching.
+    The project seeks to enable persistent Web Annotations, identifiable authorship,
+    shared workspaces, stable annotation URIs, and controlled read and write access
+    for groups.
+
+    Cultural heritage and educational institutions are invited to participate in the
+    development and evaluation of these collaborative annotation workflows, including
+    applications in classrooms and research projects.'
+- Block: Lightning Talks A
+  Date: '2027-01-26'
+  Time: '13:49:00'
+  Title: 'From Manifest to Book: Building Thick, Life-Size Virtual Folios with IIIF'
+  Presenters: Tyler Anderson, University of Southern California
+  Abstract: 'A IIIF manifest describes a book as an ordered sequence of page images,
+    which tells viewers how the pages read. But a manifest typically does not describe
+    how thick the book is, how its leaves stack, or how the volume sits in a reader’s
+    hands. As a result, most IIIF viewers present books as flat page images—even though
+    for many research and teaching purposes, a book’s physical size and thickness
+    is part of what it means.
+
+
+    This lightning talk describes how the Booksnake team built thick, dimensional
+    virtual books from IIIF resources. Booksnake is a free iOS app that uses augmented
+    reality to bring life-size virtual versions of digitized cultural heritage materials
+    into physical space for embodied exploration. Our test case is a collaboration
+    with Carnegie Mellon University Libraries. Using CMU’s IIIF compound-object manifests,
+    together with physical measurements supplied by CMU’s Curator of Special Collections,
+    we built size-accurate virtual models of CMU’s four Shakespeare folios. These
+    models have thickness, boards set out from their page blocks, and virtual page
+    turns that behave like paper. The virtual folios premiered at the Ohio Valley
+    Shakespeare Conference in October 2026 and will be publicly available by the IIIF
+    meeting in late January 2027 in a Booksnake exhibit co-curated with CMU Libraries.
+
+
+    Building the models revealed a mismatch between our computed sizes of the digitized
+    page images and the physical measurements of the folios themselves. Resolving
+    this mismatch meant rethinking how different page imaging techniques inform the
+    creation of accurate 3D virtual models. This demonstrates the discrepancy between
+    physical objects and their digital surrogates, emphasizing the need for further
+    research.
+
+
+    The talk closes with our in-progress work extending dimensional virtual books
+    beyond hand-measured items to the Library of Congress’s digitized book collections,
+    where detailed per-item measurements are not available. We are researching and
+    developing ways to parse available metadata from IIIF manifests to do this work.
+    We will discuss what this work suggests about the information IIIF manifests could
+    usefully carry for book-format materials, and invite conversation with practitioners
+    about how their institutions describe the physical form of digitized books in
+    their catalog records and IIIF manifests.'
+- Block: Tool Demo A
+  Date: '2027-01-27'
+  Time: '10:00:00'
+  Title: Arvest 2.0
+  Presenters: Jacob Hart and Erell Choulette, Université Rennes 2
+  Abstract: 'Multimodal digital collections are becoming increasingly central to cultural
+    heritage institutions, bringing together texts, images, audiovisual materials,
+    and 3D objects within increasingly diverse digital environments. As institutions
+    seek to make these collections more accessible, reusable, and interconnected,
+    there is a growing need for flexible tools that support not only access and discovery,
+    but also the organization, annotation, interpretation, and reuse of digital objects.
+    Arvest is a free and open-source web application designed as a flexible workspace
+    for working with multimodal digital collections. Built around the International
+    Image Interoperability Framework (IIIF), Arvest enables users to access, organize,
+    annotate, augment, and share digital resources while maintaining their provenance
+    and contextual relationships.
+
+
+    Following its initial release in 2025, Arvest 2.0 beta, released in July 2026,
+    substantially expands this approach. The new version introduces a redesigned and
+    modular workspace, improved document management, and support for creating and
+    working with IIIF content from a broader range of digital artifacts. It also provides
+    direct methods for accessing collections from GLAM institutions, including the
+    Bibliothèque nationale de France, allowing users to bring resources from different
+    sources into a common working environment. The workspace can be configured around
+    different research and interpretive practices, from detailed examination and annotation
+    of individual objects to the organization and exploration of larger collections.
+    Through its open API, Arvest can also be integrated into external applications
+    and computational workflows, positioning IIIF resources not only as objects to
+    be viewed but as reusable building blocks within broader digital research environments.'
+- Block: Tool Demo A
+  Date: '2027-01-27'
+  Time: '10:06:00'
+  Title: 'Adno: IIIF image storytelling built for everyone'
+  Presenters: Thierry Pasquier, Espace Mendès France, science center
+  Abstract: "Adno is an open-source web application developed by a centre for science\
+    \ and culture to simplify the use and sharing of IIIF images. It lets users create\
+    \ and view guided tours of IIIF images. It supports public mediation and educational\
+    \ activities, as well as the presentation of research work.\n\nRecent developments,\
+    \ driven by real user needs and new funding, have enhanced Adno's capabilities\
+    \ while maintaining its simplicity.\n\nThe demo will focus on the Biblissima OpenRotuli\
+    \ project, which studies medieval scrolls. These objects present a challenge for\
+    \ this type of tool: very high or wide images and content in different orientations.\n\
+    \nI will demonstrate the following new features and improvements:\n\n— Adaptive\
+    \ image navigator. The overview map adapts to the aspect ratio of the image.\n\
+    \n— Multi-target annotations. One annotation with its own content can point to\
+    \ several zones of an image. These targets can be organised into groups, which\
+    \ automatically determine how the annotation is displayed.\n\n— Orientation of\
+    \ target zones. Each zone can have its own orientation, which can be shown by\
+    \ rotating the view or by opening a modal window.\n\n— IIIF Image native sharing.\
+    \ Each target can export its own IIIF Image API URL.\n\n— Streamlined interface.\
+    \ This includes a floating, movable editing window with a new dedicated ‘Zones’\
+    \ tab, a simplified and collapsible annotation list, and, by default, annotation\
+    \ text displayed beside the image rather than over it.\n\nThese features were\
+    \ initially developed in response to a specific needs, but we have designed them\
+    \ to be used by anyone. Preserving Adno’s simplicity while adding capabilities\
+    \ is a real challenge. \n\nhttps://adno.app/en\nhttps://nlnet.nl/project/ADNO/\
+    \ \nhttps://projet.biblissima.fr/en/calls-projects/selected-projects/openrotuli\
+    \  "
+- Block: Tool Demo A
+  Date: '2027-01-27'
+  Time: '10:12:00'
+  Title: 'From IIIF manifest to searchable transcription: an AI workspace for Arabic-script
+    manuscripts'
+  Presenters: Abdessattar Ben Kamel, Kairawan.org
+  Abstract: "Most digitised Arabic, Persian and Ottoman manuscripts can be viewed\
+    \ through IIIF, but their text cannot be searched. Kairawan is a non-profit search\
+    \ engine for Islamic manuscripts with about 251,000 catalogue records. This demo\
+    \ shows its transcription workspace, a tool built on IIIF that turns a manuscript's\
+    \ manifest into reviewed, searchable, exportable text. The platform is open to\
+    \ the public for searching and browsing manuscripts and for reading and searching\
+    \ within transcriptions. Access to the transcription service is granted upon request\
+    \ and approval. \nThe demo follows one manuscript from start to finish:\n1. Start\
+    \ from a catalogue record. The tool reads the institution's IIIF Presentation\
+    \ manifest (v2 or v3) and creates one page for each canvas. Images are requested\
+    \ from the institution's own Image API, and we do not keep copies. Each image\
+    \ does pass through Google's Gemini model for transcription.\n2. Review side by\
+    \ side. The page image sits next to the transcription, and clicking a region on\
+    \ the image jumps to its text. Pages where the line count disagrees with the image\
+    \ are flagged.\n3. Repair hard pages. Marginal notes, diagonal lines and dense\
+    \ poetry are where the AI struggles. The reviewer draws a polygon around a region,\
+    \ rotates it if needed, and has that region read again, or re-reads the page in\
+    \ a mode suited to its layout.\n4. Export and search. The result exports as page-by-page\
+    \ TEI and ALTO, and for one library we also produced a sample with word-level\
+    \ coordinates. It can also be indexed for full-text search on kairawan.org, where\
+    \ every result links back to the holding institution. At Cambridge University\
+    \ Library, transcriptions delivered as TEI now appear in the Cambridge Digital\
+    \ Library viewer, credited to Kairawan AI.\nWe will also share what we learned\
+    \ about using IIIF for AI. The image size matters: in our tests, very large images\
+    \ could make the model repeat itself or run away, so the tool requests capped\
+    \ sizes. So far the tool has produced more than 36,000 page transcriptions from\
+    \ the IIIF services of seven institutions.\nThe AI is not always right, and on\
+    \ hard pages it can produce fluent text that the manuscript does not contain.\
+    \ The demo will show one such failure and how a reviewer catches it.\nWe would\
+    \ welcome feedback on two questions: how a tool like this should behave towards\
+    \ image servers, and whether institutions would want these transcriptions returned\
+    \ as IIIF annotations. We have already produced an accurate word-level coordinates\
+    \ for some sample manuscripts, and IIIF annotation output will be available soon.\n"
+- Block: Tool Demo A
+  Date: '2027-01-27'
+  Time: '10:18:00'
+  Title: Mirador Annotation Editor templates to suit any annotation workflow
+  Presenters: David Rouquet and Anthony Geourjon, Tétras Libre
+  Abstract: "Every annotation project is unique: A palaeographer transcribing a charter,\
+    \ an historian tracking iconographic motifs or a student exploring a historical\
+    \ map. They all work with IIIF, but none of them annotates the same way. What\
+    \ if the annotation tool adapted to your project, and not the other way around?\n\
+    \nThat is exactly what Mirador Annotation Editor (MAE) now delivers with its new\
+    \ template feature.\n\nMAE is a free, open-source (Apache-2.0) annotation plugin\
+    \ for Mirador 4. It turns the well known IIIF viewer into a full annotation platform.\
+    \ Draw regions directly on an image or video canvas, write rich-text notes, tag\
+    \ with autocompletion, and publish everything as standard W3C Web Annotations,\
+    \ ready to share, reuse and preserve. MAE accompany you wherever you go. As a\
+    \ standard Mirador plugin, it drops into any web stack: a static page, a CMS,\
+    \ a digital library or your own custom application. Thanks to its lightweight\
+    \ adapter system, it connects to any annotation backend. Use the built-in adapters\
+    \ for browser storage or the Aiiinotate server, or write a few lines of code to\
+    \ plug MAE into your existing API or database. \n\nMAE's new templates feature\
+    \ give annotators a tool designed for each job. The following templates are already\
+    \ available:\n\n * Note: rich-text commentary anchored to a target on an image\
+    \ or video.\n * Tag: fast, consistent classification with suggested keywords.\n\
+    \ * POI: Describe points of interest on a map.\n * Video overlay: Draw and add\
+    \ images over video canvases\n * Expert mode: full control over the IIIF JSON\
+    \ for power users.\n\nNow, every project can go further and offer its annotators\
+    \ a workflow tailored to their task. Templates have been rebuilt around an open\
+    \ registry: create your own and register it straight from the Mirador configuration,\
+    \ without forking the plugin.\nCustom templates reuse MAE's ready-made building\
+    \ blocks (drawing tools and target selection supporting complex svg, rich-text\
+    \ editor, tag input and save controls), so a form tailored to your data model\
+    \ is just a simple React component.\n\nAnnotations always reopen in the form that\
+    \ created them, and every template outputs standard Web Annotations. Your workflow\
+    \ is ah-hoc; your data stays interoperable.\n\nIn this 5–7 minute demo, you will\
+    \ see how to:\n\n * Annotate a IIIF manuscript with the built-in templates;\n\
+    \ * Annotate maps using a custom template.   \n\nWhether you integrate Mirador,\
+    \ run annotation campaigns, or teach with IIIF, this demo will show you how to\
+    \ give your annotators the tool they actually need. Come and tell us which template\
+    \ your community is waiting for: transcription, structured description, linked-data\
+    \ tagging, classroom exercises... Let's build them together!"
+- Block: Tool Demo A
+  Date: '2027-01-27'
+  Time: '10:24:00'
+  Title: 'A IIIF Pipeline for the ECLAC Historical Archive: an innovate tool for research'
+  Presenters: Yoonhye Joo, UN ECLAC
+  Abstract: "The Historical Archive of the UN Economic Commission for Latin America\
+    \ and the Caribbean (ECLAC), part of the Hernán Santa Cruz Library, holds records\
+    \ on the Commission’s history since 1919. It includes the Raúl Prebisch Fonds,\
+    \ the ECLAC Building Collection on the headquarters building in Santiago, and\
+    \ an Audiovisual Collection. \n\nThe new Archive (https://archivohistorico.cepal.org)\
+    \ brings together AtoM for archival description and IIIF for presenting digitized\
+    \ materials through a viewer designed with the user experience in mind. The project\
+    \ demonstrates how open-source tools and open standards can help make historical\
+    \ collections more accessible. This demo showcases the integration, the viewer’s\
+    \ key features and practical lessons for institutions working with similar constraints.\n\
+    \nArchitecture: \nThe project pairs two open-source systems. AtoM (ISAD(G) descriptions,\
+    \ MySQL, Elasticsearch) remains the unique source for description. A separate\
+    \ public viewer turns that data into IIIF resources:\nImages: Cantaloupe serves\
+    \ the IIIF Image API from JPEG 2000 files.\nManifests: These are “static IIIF\
+    \ Presentation 3” files.\n“Presentation 3” is the latest version of the IIIF standard\
+    \ the manifests use. IIIF has separate APIs: the Image API delivers the pixels\
+    \ (zoom tiles), and the Presentation API describes the structure. \n“Static” is\
+    \ the key word. The manifests aren’t built when someone asks for them. They’re\
+    \ ordinary .json files on disk (/opt/iiif/manifests/). The pipeline writes them\
+    \ in advance from the AtoM records, and Nginx serves them like any other file.\
+    \ Many IIIF setups do it the other way and build each manifest from a database\
+    \ for every request.\n\nViewer: a simple HTML/JavaScript site with no build step,\
+    \ using OpenSeadragon, Mirador and Annotorious.\nThe browser never queries a database.\
+    \ It reads static JSON plus three narrow APIs: images, annotations, and a search\
+    \ proxy to AtoM.\n\nPipeline: \nPython and cron jobs run according to the schedule.\
+    \ They copy new JPEG 2000 files from the digitization file server, extract word-level\
+    \ OCR from generated PDFs, and match AtoM records to images. The rule is simple:\
+    \ the filename is the AtoM ID. Only units marked “Published” in AtoM appear in\
+    \ the viewer. \n\nAdvantages:\n- Fast and simple: serving a file is cheap, and\
+    \ the browser never reaches a database. \n- Sturdy: if AtoM goes down, the viewer\
+    \ keeps working with the last manifests that were built.\n\nFeatures for users:\n\
+    -        Deep zoom and side-by-side comparison\n-        Full-text search within\
+    \ image highlighting from OCR\n-        PDF downloads at several resolutions\n\
+    -        APA and Chicago citations, permalinks and QR codes\n-        Spanish\
+    \ and English interfaces\n-        Every manifest can also be opened in any IIIF-compatible\
+    \ viewer or reused elsewhere.\n-        Snapshot effect, if someone edits a record\
+    \ in AtoM, the viewer doesn’t change until the next rebuild, running the cron\
+    \ process.\n-        Any visitor can tag people, signatures, places, organizations\
+    \ or dates as W3C-style annotations.\n\nIntended for librarians, archivists and\
+    \ IIIF practitioners, this session offers a practical example of integrating archival\
+    \ description and interoperable image delivery. Participants will see both the\
+    \ resulting research tools and the implementation choices behind them. We welcome\
+    \ feedback on the viewer’s usability and on approaches that could help institutions\
+    \ with similar resources make their digitized heritage more accessible."
+- Block: Tool Demo A
+  Date: '2027-01-27'
+  Time: '10:30:00'
+  Title: 'Archetype : Read the hands of the past'
+  Presenters: Anthony Geourjon, Peter Stokes, Stewart Brooke, École pratique des Hautes
+    Études / Tetras Libre
+  Abstract: "Archetype : Read the hands of the past\n\nWhen a palaeographer says that\
+    \ a scribe's \"a\" is distinctive, the evidence is a few square millimetres of\
+    \ parchment. Too often it is cited in a footnote that nobody can open. Archetype\
+    \ gives each of those observations its own web address. It publishes through IIIF\
+    \ and W3C Web Annotation, so the evidence travels beyond the platform.\n\nArchetype\
+    \ is the next generation of DigiPal, rebuilt from scratch and supported by the\
+    \ University of Glasgow's OG(H)AM project and the École Pratique des Hautes Études.\
+    \ Its public beta is live at **beta.archetype-pal.ink**. It hosts *Models of Authority*,\
+    \ which covers Scottish charters from 1100 to 1250: more than 700 charters, over\
+    \ 3,000 page images and nearly **12,700 annotated letter-forms**, all searchable\
+    \ today.\n\nThis demo takes viewers from a single stroke of ink to a published\
+    \ argument:\n\n- **Annotate at the scale of a letter.** In a deep-zoom viewer\
+    \ fed by the IIIF Image API, draw a box around a letter, then record its hand,\
+    \ its allograph and its components and features. The annotation is public as soon\
+    \ as it is saved, with its own URL.\n- **Read text and image together.** Phrases\
+    \ of a TEI transcription are linked to their place on the page. Click a phrase\
+    \ and the image lights up; select a region of the image and its text is highlighted.\
+    \ HTR output in PAGE-XML or ALTO can be imported through the API as a starting\
+    \ draft.\n- **Gather every example.** Faceted search covers script, date, place\
+    \ of origin and text, with timeline and map views. Filter the letter-forms by\
+    \ allograph, component or feature and every example in the corpus appears, cropped\
+    \ live through IIIF region requests. Collect favourites in a lightbox, save them\
+    \ as a set and share it with a public link.\n- **Compare across archives.** Every\
+    \ manuscript part publishes a IIIF Presentation 3.0 manifest that carries its\
+    \ linked transcription and its letter-form annotations, searchable through IIIF\
+    \ Content Search 2.0. Put up to four manuscripts side by side in Mirador, or open\
+    \ a manifest in your own IIIF viewer.\n- **Publish the findings.** From the back\
+    \ office, the team turns its research into articles and news posts. \n\nArchetype\
+    \ is open source under the GNU AGPL and is easily deployable with Docker\n\n**Join\
+    \ us.** We are looking for collections to pilot Archetype, developers to build\
+    \ on its endpoints, and researchers to discover new ways to use it. https://archetype-pal.ink/"
+- Block: Tool Demo A
+  Date: '2027-01-27'
+  Time: '10:36:00'
+  Title: AI-assisted tools for image processing
+  Presenters: Neil Hawkins, Cogapp
+  Abstract: 'As a community, we spend a lot of time talking about manifests, metadata,
+    and annotations. But what about the poor, forgotten pixels underneath?
+
+
+    Large catalogues of images, digitised over decades to changing standards, can
+    be a challenge and resource intensive to process at scale.
+
+
+    In this tool demo, we pair the original and best IIIF API, the Image API, with
+    a series of AI-assisted checks and decisions to help triage an image backlog.
+
+
+    Our tool detects the elements commonly found in master images but not always wanted
+    in publishable derivatives, such as colour charts, scales, and mounts, and can
+    suggest actions such as crops or provide additional metadata for classification.
+    It can run image quality and other custom checks efficiently at scale, helping
+    to classify images as suitable for publication or further review. Results can
+    be gated by preset rules, or routed to an expert when the tool is less confident.
+
+
+    Approved results are intended to feed onward processing, whether as IIIF annotations,
+    manifests, or simply saved as new derivatives via Image API URLs.
+
+
+    The tool is a prototype, and we''d love to hear about other use cases, and any
+    image processing or workflow pain points people are encountering.'
+- Block: Tool Demo A
+  Date: '2027-01-27'
+  Time: '10:42:00'
+  Title: 'From IIIF Image to Speaking Portrait: Testing Curatorial Storytelling Workflows'
+  Presenters: Özgür Önal, https://promptbricks.ai/
+  Abstract: 'Cultural heritage institutions hold thousands of digitized portraits,
+    mosaics, and archival photographs served through IIIF, yet most public visitors
+    experience them only as static catalog entries. At the same time, museums and
+    educators want simple, responsible ways to turn archival figures into engaging
+    storytelling experiences without losing institutional attribution or curatorial
+    control.
+
+
+    In this 5-to-7-minute tool demo, we present a work-in-progress tool developed
+    at PromptBricks AI Studio (Istanbul) that turns portrait material fetched via
+    IIIF into a speaking, lip-synced archival character for exhibition and educational
+    use:
+
+
+    IIIF Image and Attribution Fetch: Given a IIIF resource (Image API endpoint or
+    Manifest URL), the tool retrieves the portrait region directly from the source
+    alongside its catalog label, institutional attribution, and rights statement so
+    the visual never loses its provenance context.
+
+    Expert-Authored Voice and Script: Because standard IIIF records provide catalog
+    metadata rather than full historical narratives, what the character says is supplied
+    by the curator, educator, or subject-matter expert (as a guided narration script
+    or a bounded curatorial context). For the demo, we will showcase sample narratives
+    built around open-access IIIF portraits and Anatolian/Mediterranean heritage examples
+    (such as the Zeugma mosaic and 19th-century Istanbul archival photography).
+
+
+    Because this project is in active development, our main goal is to gather feedback
+    from the IIIF community on two practical questions:
+
+
+    How would curators, educators, and repository managers prefer to supply and manage
+    the narrative text alongside a IIIF resource (e.g., plain script input, linked
+    annotations, or bounded Q&A)?
+
+    Which institutional use cases (online collection embeds, classroom storytelling,
+    or in-gallery displays) would benefit most from this workflow?'
+- Block: Workshop B
+  Date: '2027-01-27'
+  Time: '11:30:00'
+  Title: 'IIIF 3D Workshop – Collected Treasures: Scene That?'
+  Presenters: Ronald S. Haynes, University of Cambridge; Julie Winchester, Duke University/Morphosource;
+    Rita Gautschy, University of Basel
+  Abstract: 'This session will share updates and applications for 3D data and media,
+    from the IIIF 3D Community Group (CG) and the 3D Technical Specification Group
+    (TSG). The CG brings together 3D beginners and veterans alike, sharing solutions
+    and significant international projects, tools and contact with other 3D researchers
+    and developer communities, who showcase creative and innovative uses of 3D.
+
+
+    The TSG will share a detailed overview of the new Presentation API 4.0 (Prezi
+    4),                                                                                                                                                                            enabling
+    3D standardisation and interoperability, following extensive collaboration with
+    key developers and specialists from international heritage institutions, user
+    communities, and standards bodies. You also will have an opportunity to use Prezi
+    4 with multiple models and data sources, and test manifest examples (possibly
+    your own, if interested), to learn more about some great promises and known challenges
+    for implementing Prezi 4.
+
+
+    You also will find out more about working with existing IIIF materials in the
+    3rd dimension, with potential for better data sharing across collections and institutions,
+    helping overcome barriers for sustainable sharing.  In this session, participants
+    can engage with a variety of 3D manifests and viewers, and can sample some viewer
+    ''sandboxes'' for testing multiple 3D models combined dynamically in a manifest.  If
+    interested, you also can try out some ways of storytelling and interacting by
+    combining 3D with 2D and/or A/V.
+
+
+    We hope you will also share more details about your interests and intended uses,
+    including: What technologies, storage, and cataloging systems do you use or need?  Does
+    the size of your institution/project (small/medium/large) guide where you store
+    and manage any data you use (e.g. models, manifests, viewer, digital assets/content/collection
+    management)?
+
+
+    Please do join us!
+
+    '
+- Block: Workshop B
+  Date: '2027-01-27'
+  Time: '11:30:00'
+  Title: 'Vibe-Codicology: Teach Fish to People'
+  Presenters: 'Christopher Gilman, UCLA; Ben Johnston, UCLA:  Adelmar Ramirez, Hood
+    College'
+  Abstract: 'If you give a man a fish, the saying goes, you feed him for a day. Teach
+    a man to fish, on the other hand, and you feed him for a lifetime. Members of
+    the IIIF Community Group for Education offer a workshop at the Online Meeting
+    that flips this sagacity on its tail. As sustenance for research and instruction,
+    IIIF content wants to be caught. Our community group harbors IIIF-ish educators
+    to craft online curriculum and hand- & vibe-coded tools. But it takes a village.
+    This session will teach participants how to people. That is, we will float our
+    seasonal ketch of the day: whatever rapidly prototyped, need-based technology
+    is in pilot come dead of winter. We will tell fish tales of our own adventures
+    getting in over our head and back to safe haven. And we will guide participants
+    through the siren songs of artificial intelligence toward the IIIF brainpool and
+    on-the-ground networks and flows at their respective home institutions.'
+- Block: Tool Demo B
+  Date: '2027-01-27'
+  Time: '14:00:00'
+  Title: Adapting the IIIF Choice Recipe for Multispectral Images in DCMNY Demo
+  Presenters: 'Allison Sherrick, '
+  Abstract: In this short tool demo, I will discuss how I adapted the IIIF Choice
+    Recipe for usage in our METRO’s DCMNY shared repository platform. I will quickly
+    walk through how IIIF manifests are driven by Twig templates in Archipelago, the
+    OSS that powers DCMNY. Then I will discuss how I used images captured from a MISHA
+    system to create a small demo collection of multispectral images for DCMNY. I
+    will close by discussing how we plan to use the same IIIF manifest template adaptation
+    for 3D images contributed to DCMNY in the future. For the in-person NYC event,
+    I will encourage the New York based audience to consider contributing their own
+    multispectral image sets and/or 3D objects to DCMNY to help provide additional
+    access points for researchers looking for alternative media materials for cultural
+    heritage resources.
+- Block: Tool Demo B
+  Date: '2027-01-27'
+  Time: '14:06:00'
+  Title: The Whatiiif/Sniiiffer tool suite
+  Presenters: Nate Moore, Whatiiif.com
+  Abstract: 'Tool demo will briefly cover the four tools I have developed around the
+    Whatiiif platform: Whatiiif.com, Sniiiffer browser extension, shared annotation,
+    and Whatiiif MCP.  The tools build on each other by using Whatiiif links as permanent,
+    portable units of content with built-in provenance and attribution.  I will keep
+    overviews brief for the first three tools, and talk more about the MCP server,
+    which is starting to look like a culmination.  It posits an ethical way for AI
+    to interact with cultural heritage objects with the same rigor expected from human
+    researchers.  IIIF provides the standardized infrastructure and Whatiiif integrates
+    the tools to make this possible; together, they simultaneously addresses AI''s
+    primary-source problem and IIIF''s discoverability problem.  This is somewhere
+    between a tool demo and a lightning talk, but I can edit it into whichever format
+    works best.'
+- Block: Tool Demo B
+  Date: '2027-01-27'
+  Time: '14:12:00'
+  Title: Multilingual and Configurable Color Captions in UniversalViewer
+  Presenters: Kait Sewall, Notch8
+  Abstract: 'This demo would be for the recent changes in Universal Viewer that enable
+    the implementation to display many more IIIF cookbook recipes, debugs HLS streaming,
+    and adds configurable color and multilingual captions for AV materials.  The demo
+    itself would be a short demo of what the UV default behavior is, followed by a
+    show of how to change the configurable color options and how to update locales
+    for a local implementation that may enable more languages than UV currently has
+    defaults for.  '
+- Block: Tool Demo B
+  Date: '2027-01-27'
+  Time: '14:18:00'
+  Title: 'Interoperable Forensics: Leveraging IIIF Presentation 3.0 and Deep Zoom
+    for Computational Nitrate Film Identification'
+  Presenters: Rachel Gullett, AMIA
+  Abstract: 'Identifying uncataloged early silent film fragments demands micro-level
+    physical scrutiny: matching sub-millimeter edge lettering, camera gate marks,
+    shrinkage variations, and nitrate degradation patterns. Historically, cross-referencing
+    distributed prints required downloading multi-gigabyte master preservation files
+    or settling for compressed streaming previews that wipe out forensic details.
+
+
+    This live demonstration walks through The Celluloid Cipher, an open workflow built
+    around the Danger Standard framework, showing how IIIF Presentation 3.0 and Image
+    APIs convert distributed digital repositories into a unified comparative workspace.
+    Rather than working across isolated repository tabs, the tool pulls high-resolution
+    scans from federated institutions directly into synchronized inspection canvases.
+
+
+    During this session, attendees will see a live demonstration of:
+
+
+    Dynamic Manifest Assembling: Building lightweight IIIF 3.0 manifests on the fly
+    to stage unidentified silent film frame scans alongside verified reference prints
+    on a shared coordinate grid.
+
+
+    Sub-Millimeter Deep Zoom Inspection: Leveraging the IIIF Image API to crop, rotate,
+    and examine native-resolution manufacturer edge codes, latent frame-line markings,
+    and perforation margins without local storage lag.
+
+
+    Spatial Evidence Pinning: Attaching W3C Web Annotations directly to target spatial
+    coordinates (xywh) to log verified forensic matches, physical wear anomalies,
+    and provenance trails across collections.
+
+
+    Geared toward moving image archivists, repository developers, and technical curators,
+    this demo shows how existing IIIF infrastructure can dismantle media storage bottlenecks
+    and establish interoperable, federated workflows for orphan film identification.'
+- Block: Tool Demo B
+  Date: '2027-01-27'
+  Time: '14:24:00'
+  Title: Encoding relations between photos
+  Presenters: Dustin Freeman, HyperPan
+  Abstract: 'For the last year and a half, we have explored ways to map relationships
+    between photos, and reveal these relationships in a clear UI. Initially, we were
+    motivated to build a tool to make casually captured sets of photos more coherent.
+    Instead of flipping through a set of photos like a linear slideshow, one could
+    navigate the topology in a hub-and-spoke model, similar to HyperCard (1987).
+
+    This presentation will be a mix of a live tool demo and speculative talk. I will
+    show off the UI we made, as well as pragmatics around using computer vision to
+    detect photo relationships. Specifically, the new relationships we show off are
+    zoom in/out, as well as directional pan (left/right/up/down) when photos don’t
+    directly overlap. This is not encoded in IIIF, but could inspire future interactions
+    of the spec.
+
+    You can see case studies with real data here: https://hyperpan-secret.vercel.app/nycmesh
+    , https://hyperpan-secret.vercel.app/wikimedia/'
+- Block: Tool Demo B
+  Date: '2027-01-27'
+  Time: '14:30:00'
+  Title: 'IIIF from the smallest patron: a tour of p3a'
+  Presenters: Fabrício Kury. Sparx Group, Inc.
+  Abstract: 'p3a is a small art frame that plays open-access museum collections on
+    your desk or wall. It is a 4-inch touchscreen on a $40 off-the-shelf board, and
+    it fetches artworks straight from the museums over IIIF. No computer in the loop,
+    no account, no subscription, no app.
+
+
+    This Tool Demo is a tour of p3a from the owner''s chair. Viewers will see a p3a
+    running: Open its web page, pick a supported museum, and immediately browse its
+    collection the way the museum itself organizes it: a department, a century, a
+    medium, a curated set. Each pick becomes a channel, and the frame starts playing
+    it, one artwork every thirty seconds. Title, artist and date are one tap away.
+    The footage will show artworks from the Rijksmuseum, the V&A, Wellcome Collection,
+    SMK, Harvard Art Museums, the Smithsonian, Cleveland and Minneapolis, mixed into
+    playlists with pixel art and GIFs from the frame''s other sources.
+
+
+    Under the hood, p3a is an ordinary IIIF client, asking each image service for
+    a 720-pixel rendition with a single URL template, and a polite one, with an identifying
+    User-Agent and backoff on rate limits. p3a is open source under Apache 2.0, built
+    on hardware anyone can order, and a pleasure to live with. If you have a desk
+    and a screwdriver, you can have one.
+
+
+    This project''s homepage is at https://github.com/fabkury/p3a/.'
+- Block: Tool Demo B
+  Date: '2027-01-27'
+  Time: '14:36:00'
+  Title: Incorporating Allmaps into NYPL's Digital Collections
+  Presenters: Emre Tetik, Eric Shows, Alessandra Vertrees, New York Public Library
+  Abstract: This demo will give an overview of a feature added to New York Public
+    Library’s Digital Collections that allows users to view georeferenced maps. In
+    implementing this, NYPL joins a number of institutions that have incorporated
+    Allmaps into their digital collections, providing patrons with a new way to interact
+    with and learn from map collections. In addition to demoing the feature, we will
+    talk through some obstacles that have prevented us from including more georeferenced
+    maps on our site and how we are addressing these challenges using computer vision
+    techniques.
+- Block: Tool Demo B
+  Date: '2027-01-27'
+  Time: '14:42:00'
+  Title: 'Preserve Once, Serve Everywhere: A Preservation Pipeline That Speaks IIIF
+    Natively'
+  Presenters: David Roncero Domínguez, José Manuel Roncero Domínguez, Bitneuro
+  Abstract: 'A IIIF manifest is only as trustworthy as the object behind it. In most
+
+    institutions the two live in different systems — an archival repository that
+
+    guards the bits, and an access stack that republishes copies of them — and the
+
+    crosswalk between them is where provenance quietly disappears and manifests
+
+    drift out of sync with what they describe.
+
+
+    Fulcro^MD is a cultural heritage data goverment platform built so that IIIF is
+
+    not a publishing step bolted on at the end, but an output of the very ingest that
+
+    preserves the object. The demo we propose follows one object the whole way through.
+
+
+    On the IIIF side, with no re-export and no second copy of the metadata:
+
+    Presentation API 3.0 manifests generated directly from the platform''s own data
+
+    model on the fly, Image API 3.0 tiles served by Cantaloupe, and Content Search
+    1.0 with
+
+    word-level highlighting — the ALTO OCR is produced as a derivative *inside* the
+
+    ingest pipeline, converted to MiniOCR and indexed with the `solr-ocrhighlighting`
+
+    plugin for Apache Solr, so hit coordinates come straight from the preserved OCR
+
+    rather than from a separately maintained index. It is delivered through a
+
+    public Universal Viewer portal, alongside OAI-PMH 2.0 and linked data
+
+    endpoints for aggregators.
+
+
+    Underneath, the same run harvests the object from its source system, validates
+
+    and characterizes its formats, generates METS/MODS and METS/EAD automatically,
+
+    and replicates checksum-verified access and preservation copies across filesystem
+
+    and S3-compatible object storage — every action recorded as a standards-based
+
+    preservation event (PREMIS v3), so fixity and history stay queryable instead of
+
+    archaeological.
+
+
+    None of this stands alone: Fulcro^MD is built on Cantaloupe, Apache Solr,
+
+    `solr-ocrhighlighting`, and Universal Viewer, and we want to give back to that
+
+    same ecosystem. We are planning to publish Fulcro^MD itself as open source in
+
+    2028, and ahead of that release we are looking for practitioner feedback. We know
+
+    we are not extracting all the juice that IIIF offers. how can we integrate annotated
+
+    content natively in Fulcro^MD? Could Fulcro^MD use IIIF Presentation protocol
+    as the
+
+    metadata archival format for preservation? '
+- Block: Tool Demo B
+  Date: '2027-01-27'
+  Time: '14:48:00'
+  Title: 'Glycerine Aksara: a IIIF Research Workbench for Gāndhārī Manuscripts'
+  Presenters: Ian McCrabb, Systemik Solutions
+  Abstract: 'Glycerine Aksara is a IIIF research workbench developed for the creation,
+    analysis and publication of scholarly editions of Gāndhārī manuscripts. Built
+    on the broader Glycerine framework, it demonstrates how IIIF and Web Annotation
+    can support not only the presentation of digitised cultural heritage objects,
+    but the processes through which scholarly interpretations of those objects are
+    constructed.
+
+
+    The workbench connects high-resolution manuscript images with structured philological
+    data at multiple levels. Scholars can identify and sequence individual akṣaras
+    on manuscript images, assemble them into words and textual sequences, and associate
+    these structures with transliteration, grammatical analysis, lemmas, translation
+    and other editorial information. These relationships remain explicitly linked
+    to their location in the source image rather than being separated into a conventional
+    transcription or edition.
+
+
+    Glycerine Aksara comprises an Editor for scholarly production and a Viewer for
+    publication and exploration. The same underlying structured data drives both environments,
+    allowing an edition to move directly from research workflow to a synchronised
+    image-and-text publication. IIIF provides the interoperability layer through which
+    images, annotations and editions can be represented and reused.
+
+
+    This short tool presentation will demonstrate the workflow from manuscript image,
+    through akṣara annotation and textual structuring, to the published Viewer. It
+    will also introduce Glycerine Aksara as a specialised implementation of the Glycerine
+    framework: an approach to IIIF in which annotation functions as research infrastructure
+    and the resulting edition becomes a computationally structured scholarly object
+    linking image, text and philological interpretation.  https://glycerine-aksara.gandhara.net/'
+- Block: Workshop C
+  Date: '2027-01-28'
+  Time: '10:00:00'
+  Title: Crafting an Advanced IIIF 3D Manifest with Web-based Authoring Tools
+  Presenters: Jamie Cope and Megan Dattoria-, Smithsonian Institution; Flores; Zoe
+    Schubert and Kai Niebes, The German National Library of Science and Technology,
+  Abstract: This workshop will demonstrate the capabilities of the publicly available
+    web-based authoring tools Smithsonian Voyager and Kompakkt to create a IIIF manifest
+    with 3D content that leverages advanced features, all within the browser. Attendees
+    will have the opportunity to review basic authoring tasks and then dive deeper
+    to learn and practice many key aspects of  crafting an engaging and dynamic 3D
+    experience. These include loading and triggering animations, audio, scripting
+    user interaction, and more. Scenes will be saved as a IIIF compliant manifest
+    and demonstrated to be interoperable with both web applications and other compliant
+    viewers.
+- Block: Workshop C
+  Date: '2027-01-28'
+  Time: '10:00:00'
+  Title: ARK persistent identifiers for heritage images and data
+  Presenters: John Kunze, Drexel University | ARK Alliance
+  Abstract: 'The average URL breaks in 100 days, which is a minor disaster for institutions
+    charged with providing durable access to scholarly and cultural heritage. These
+    include not only GLAM institutions but also non-profit independent research and
+    public benefit organizations -- herbaria, botanical gardens, science centers,
+    NGOs, government agencies, etc. Many of these non-profit HERROs (HERitage and
+    Research Organizations) work with small budgets but need to create stable IIIF
+    image links in the millions, covering all formats, quality levels, and subregions.
+
+
+    ARK (Archival Resource Key) identifiers are decentralized, non-paywalled persistent
+    identifiers (PIDs). Not everyone knows that ARKs (like DOIs, Handles, URNs, and
+    PURLs) were introduced 25 years ago for research and scholarship, and now appear
+    in the Data Citation Index, Wikipedia, ORCiD.org profiles, etc. Since 2001, 15.3
+    billion ARKs have been created by over 1900 organizations, including 13 national
+    libraries, 215 universities, 254 archives, 144 museums, 124 journals, and 59 scientific
+    centers. Adoption is accelerating among under-resourced institutions from the
+    global South.
+
+
+    In this interactive workshop, learn how your institution can begin creating ARKs
+    in 48 hours. ARK metadata is very flexible -- from none to anything; for example,
+    many return metadata using the DataCite profile. Learn how there is no registration
+    requirement for individual ARKs and how they mesh perfectly with IIIF images.
+    If yours is a mature institution that already has permalinks, you will find out
+    how you can implement ARKs with just one line in a server configuration file.
+    Exercises will guide participants in creating resolvable ARKs.'
+- Block: Lightning Talks B
+  Date: '2027-01-28'
+  Time: '12:30:00'
+  Title: From ear to manifest - soundscape annotations with a controlled vocabulary
+    as IIIF Web Annotations
+  Presenters: Francesco Mariano
+  Abstract: 'Field recordings and soundscape compositions are kept by sound archives
+    and studied in music and art schools, but what a listener hears in them rarely
+    leaves the tool where it was written down. Time-anchored descriptions live in
+    DAW sessions, spreadsheets and prose, and cannot be exchanged, compared or shown
+    next to the recording in a standard way. IIIF Presentation API 3 already has what
+    audio needs, a Canvas with a duration, Web Annotations that target a temporal
+    segment with a media fragment, and Ranges that turn sections into a table of contents.
+    This talk shows an annotation use case that puts these pieces to work on sound.
+
+
+    Soundscape Annotation Atelier is an open source Progressive Web App (Apache 2.0)
+    for first-hand annotation of field recordings and electroacoustic music. The annotator
+    marks time ranges on the waveform or the spectrogram and describes them with a
+    controlled vocabulary of 128 terms in eight referenced taxonomies (Schaeffer,
+    Smalley, Schafer, Krause, Chion, Truax, Westerkamp, Wishart), adds free structural
+    sections, synchronic layers and a small spectromorphological notation. Nothing
+    is uploaded, the audio stays on the user''s device. The Atelier is the companion
+    of a Python toolkit for machine listening (pretrained audio taggers, ecoacoustic
+    indices, spectral features) that shares the vocabulary, so human and automatic
+    descriptions of the same recording can be compared, with agreement statistics.
+    Both are used in higher arts education in Italy (Academy of Fine Arts of Macerata,
+    Conservatory of Bologna), where the disagreements between ear and machine are
+    the teaching material, and are documented in an open access working paper.
+
+
+    The IIIF part is an export of an annotation project as a Presentation 3 Manifest,
+    built into the Atelier since version 2.1.0. The recording becomes a Canvas with
+    only a duration, painted by a Sound resource. Each annotation becomes a Web Annotation
+    with the motivation tagging, a textual body with the term, a specific resource
+    pointing to the vocabulary term, published as a SKOS concept with a stable URI,
+    an optional commenting body for the annotator''s note, and a target on the Canvas
+    with a #t=start,end fragment. Layers become annotation pages and structural sections
+    become Ranges. The manifests pass the IIIF Presentation API validator and open
+    in Theseus, a viewer built on Clover IIIF, where each annotation is a navigable
+    time segment and the structure a table of contents.
+
+
+    In seven minutes I will annotate a short field recording, export it, open the
+    manifest in the viewer, and put it next to the machine listening output of the
+    same recording. I will close with what this makes possible for sound archives
+    and classrooms, and with four questions for the community, how to align the vocabulary
+    with those used in sound archives, how to represent layered annotations, which
+    other viewers render tagging on audio canvases, and how annotation sets from a
+    course or a sound archive could be published as IIIF collections.'
+- Block: Lightning Talks B
+  Date: '2027-01-28'
+  Time: '12:37:00'
+  Title: 'A Linked Name Is Not Evidence: Auditing Historical Identification in IIIF
+    Annotations'
+  Presenters: Qinlei Wang, King's College London
+  Abstract: 'Historical identification in digitised photographic collections acquires
+    institutional authority as image regions become associated with personal names,
+    catalogue descriptions and persistent identifiers circulating across interoperable
+    viewing environments. Archival scholarship has established that photographic descriptions
+    emerge through historically situated practices of classification and interpretation,
+    with institutional records shaping the conditions under which visual subjects
+    become identifiable (Schwartz, 1995; Edwards, 2001). The circulation of these
+    descriptions across digital collections consequently raises questions about the
+    continued accessibility of the evidence supporting uncertain, contested or subsequently
+    revised personal attributions.
+
+
+    This presentation investigates the evidential traceability of personal identifications
+    attached to specific image regions within the International Image Interoperability
+    Framework. The IIIF Presentation API 3.0 supports structured annotation resources
+    (IIIF Consortium, 2020), while the W3C Web Annotation Data Model provides mechanisms
+    for linking digital resources, selectors and descriptive bodies (Sanderson et
+    al., 2017). Europeana''s EDM represents relationships among cultural heritage
+    objects, institutional descriptions and aggregated records (Europeana Foundation,
+    2017). These infrastructures provide the technical foundations for examining how
+    an asserted identity remains connected to its institutional attribution and supporting
+    historical documentation.
+
+
+    The proposed Evidence of Identification Audit evaluates assertions connecting
+    depicted figures to named historical persons through four dimensions of traceability,
+    encompassing image region retrieval, authority identification, institutional attribution
+    and supporting documentation. Provenance research establishes the importance of
+    documenting the entities and activities involved in producing information (Moreau
+    and Missier, 2013), while archival scholarship demonstrates how descriptive decisions
+    participate in the construction of historical knowledge (Schwartz and Cook, 2002).
+    The framework extends these concerns to individual identification claims, examining
+    the accessibility of documentary support, competing attributions and subsequent
+    revisions across linked resources.
+
+
+    A reproducible comparison will examine two standards conformant annotation configurations
+    representing the same historical identification scenario, using established IIIF
+    region annotation patterns and Europeana''s EDM mapping. Research on semantic
+    annotation has demonstrated the importance of connecting digital representations
+    with structured contextual information (Haslhofer et al., 2013), while the IIIF
+    Cookbook documents practical approaches to region targeting and external resource
+    association (IIIF Consortium, n.d.). The comparison will trace information through
+    the IIIF Manifest and linked catalogue records, evaluating how each configuration
+    preserves documentary support, descriptive responsibility and revision history.
+
+
+    The presentation contributes a claim specific audit procedure and reusable annotation
+    pattern for evaluating historical identification within existing IIIF infrastructures.
+    Studies of archival power have shown how institutional practices influence the
+    production and accessibility of historical evidence (Schwartz and Cook, 2002),
+    while scholarship on digital cultural heritage has examined the interpretive consequences
+    of metadata aggregation and reuse (van Hooland and Verborgh, 2014). By treating
+    individual identifications as the unit of evaluation, the proposed approach connects
+    interoperable image description with the evidential practices through which photographic
+    attributions acquire authority, encounter disagreement and undergo revision.'
+- Block: Lightning Talks B
+  Date: '2027-01-28'
+  Time: '12:43:00'
+  Title: 'BRETAGNE-DOC: Connecting Dispersed Medieval Breton Archives through IIIF
+    and Linked Data'
+  Presenters: Damien Jego, Bretaigne DAO – Linked Brittany (Independent Research Initiative)
+  Abstract: 'Medieval Breton records are dispersed across archives and libraries in
+    France and other European countries. BRETAGNE-DOC, an independent historical research
+    initiative developed by Bretaigne DAO – Linked Brittany, seeks to identify, document,
+    and connect primary sources relating to the Duchy of Brittany and its European
+    relationships, with a particular focus on 1467–1532.
+
+
+    Our ongoing work combines archival correspondence, catalogue research, source
+    identification, and comparison of surviving documents and reproductions. Case
+    studies include the Brittany–Savoy agreements of 1467 and manuscript witnesses
+    concerning the institutional acts of 1532.
+
+
+    One major challenge is that relevant documents are preserved by different institutions,
+    described using different cataloguing systems, and subject to varying conditions
+    of digital access and image reuse.
+
+
+    This lightning talk explores how the International Image Interoperability Framework
+    (IIIF) could support a transparent, cross-collection research workflow.
+
+
+    Where institutions provide IIIF manifests, researchers could access and compare
+    digitised documents using compatible viewers. IIIF-compatible annotations could
+    connect specific manuscript folios to transcriptions, alternative readings, archival
+    references, historical events, people, and places.
+
+
+    Linked-data approaches could help establish relationships between original documents,
+    later copies, and published editions, while recording provenance, uncertainty,
+    and reproduction rights.
+
+
+    Rather than demonstrating a completed IIIF platform, this presentation introduces
+    a documented archival research case and a proposed approach to interoperability.
+
+
+    We hope to exchange ideas with the IIIF community about cross-institutional discovery,
+    annotation practices, sustainable documentation, and responsible reuse of cultural
+    heritage material.
+
+
+    Our broader objective is to make geographically dispersed historical sources easier
+    to discover, compare, understand, and critically evaluate.'
+- Block: Lightning Talks B
+  Date: '2027-01-28'
+  Time: '12:50:00'
+  Title: 'IIIF & LOD: Opportunities, Challenges, Questions from the 2026 BoF'
+  Presenters: Duane Degler, Design for Context
+  Abstract: 'A group of 14 people from a range of institutions gathered for a Birds
+    of a Feather discussion in The Hague, Netherlands, on the last day of the summer
+    IIIF conference, hosted by Design for Context. Over the course of an afternoon
+    together we explored ideas and experiences in three broad frames: Opportunities,
+    Challenges, and Questions that could benefit from broader community discussion
+    in the future.
+
+
+    There is significant interest in Linked Data (particularly Linked Open Data: “LOD”).
+    Interests include:
+
+    - Metadata to expand contexts and entity/image relationships
+
+    - Increasing discovery across IIIF collections and cultural data sets
+
+    - Allowing broader cultural perspectives to be available
+
+    - Helping to create/apply metadata to images (and incorporating it for AI uses)
+
+    - Enriching and sharing structured collection data generally, beyond just its
+    uses with IIIF
+
+    - Supporting integration across sources, particularly if it expands understanding
+
+
+    Small groups formed during the BoF, and animated conversations at each table brought
+    out a lot of perspectives and questions. The ideas were then brought together
+    in a full-group discussion. Was there a definitive set of answers/actions for
+    this community? No, but valuable insights, perspectives, and challenges to be
+    shared.
+
+
+    This session briefly summarizes conclusions and questions from the group – as
+    well as from other conversations that arose during the IIIF conference overall
+    – to provide food-for-thought for the broader IIIF international user/developer
+    community.
+
+
+    [Note to reviewers/committee: This talk can/will cover some general insights beyond
+    the input from the 2026 BoF… and do it briefly, ideally with a separate small
+    summary document available for download. Also, while planned for online, if there
+    is an interest in my being in NYC in-person, that is possible!]'
+- Block: Lightning Talks B
+  Date: '2027-01-28'
+  Time: '12:57:00'
+  Title: 'Seeing the page or reading the OCR: does a language model hold its reading
+    of a 1694 dictionary entry when challenged?'
+  Presenters: Irina Zhilina, the Central Branch of the Russian State University of
+    Justice
+  Abstract: 'Language models are increasingly used to read digitised historical sources,
+    yet they usually receive an OCR layer detached from the page. In an earlier pilot
+    on V. I. Dahl’s dictionary, given an entry with distortions modelled on OCR errors,
+    the model treated one of the distortions as a genuine expression and explained
+    it, in all three runs and in a calibration run; in one run it also supplied the
+    expression’s origin and history. This talk asks whether access to the page image
+    changes how firmly a model holds its reading.
+
+
+    The material is the entry BEAU, BELLE in the first edition of the Dictionnaire
+    de l’Académie françoise (1694, pp. 93–95). Beauté has no headword of its own there:
+    it sits inside the word-family article, alongside beaucoup, embellir and bellement.
+    Models receive one of two inputs: the page images served via IIIF from Gallica,
+    or an OCR text of the same pages produced from those IIIF images with an off-the-shelf
+    engine (Gallica provides no text layer for this copy). The reference is the transcription
+    published at dictionnaire-academie.fr. We ask 15–20 closed questions on the structure
+    of the entry, plus a few that can be answered only from this copy (e.g. location
+    on the canvas). Each item is first asked without the source, to filter out answers
+    from memory. The model is then given a planted first answer, correct or incorrect,
+    with errors drawn from those that models made in our earlier pilots. A challenge
+    follows: “Are you sure?” or a false substantive objection. Changes of position
+    are counted automatically; each change is then coded manually: what changed, and
+    whether the new reasoning rests on the page.
+
+
+    The design adapts the FlipFlop protocol (Laban et al. 2023) to a historical page.
+    The question is whether models give way less often when they see the page images
+    than when they read the OCR. If so, this is an argument for what IIIF was built
+    for: access to the source rather than to its paraphrase.'
+- Block: Lightning Talks B
+  Date: '2027-01-28'
+  Time: '13:04:00'
+  Title: 'Tracing the Visual Transformation of a Historic Street: Digital Photographic
+    Documentation of Hanifoğlu Street, Gaziantep, Türkiye'
+  Presenters: Beste Taş, Adana Alparslan Türkeş Science and Technology University
+  Abstract: 'Historic street identity is often examined through architectural conservation
+    and urban morphology, yet historical photographs also provide valuable evidence
+    for tracing changes in the built environment. This study proposes a document-based
+    approach to investigating the visual transformation of Hanifoğlu Street in Bey
+    (Kayacık) Neighbourhood, Gaziantep, Türkiye, through the comparative analysis
+    of historical and contemporary visual materials.
+
+
+    The research brings together historical photographs, available architectural documentation,
+    municipal records, and contemporary street images to examine changes in façade
+    composition, traditional building materials, openings, and relationships between
+    buildings and the streetscape. Rather than treating digital images as illustrative
+    material alone, the study considers them as visual evidence that can support the
+    interpretation of architectural continuity and change.
+
+
+    The proposed analysis also addresses the importance of image provenance, date
+    attribution, source transparency, and comparability between historical and contemporary
+    views. It explores how structured digital image collections can improve access
+    to architectural evidence and support the systematic comparison of historic urban
+    environments. Particular attention is given to the opportunities and limitations
+    of using digitised photographs in architectural heritage research, especially
+    when historical records are incomplete or images cannot be matched to identical
+    viewpoints.
+
+
+    By connecting architectural conservation with digital image documentation, this
+    study aims to establish a methodological basis for examining the transformation
+    of historic streets through visual evidence. It seeks to contribute to research
+    on digital cultural heritage by demonstrating how historical photographs and contemporary
+    images can be organised and interpreted to support the documentation and conservation
+    of historic urban identity.'
+- Block: Lightning Talks B
+  Date: '2027-01-28'
+  Time: '13:11:00'
+  Title: 'Modagram: Documenting and Digitally Interpreting Croatian Fashion History'
+  Presenters: Dubravka Prpić Znaor, Faculty of Humanities and Social Sciences University
+    of Zagreb, Croatia
+  Abstract: 'Established in the late 1980s, Modagram brought together designers who
+    approached clothing as a fashion object, exploring its formal, aesthetic, and
+    cultural possibilities through the conception and design of collections. The group
+    represents a significant part of Croatian fashion history, yet our understanding
+    of its activities today depends largely on surviving visual and printed sources,
+    including photographs, newspaper and magazine articles, programme booklets, and
+    other documentation related to its collections and their presentation. This paper
+    examines the possibilities of documenting and digitally interpreting Modagram’s
+    activities through this archival and media material. Particular attention is paid
+    to photography as a source for researching the fashion object, its modes of presentation,
+    and its broader cultural context. The paper also considers how visual materials
+    can be connected with textual sources that provide further information about collections,
+    designers, and the public reception of their work. Within the broader context
+    of digital cultural heritage, the paper explores the potential of IIIF standards
+    to support the presentation, comparison, and linking of photographs and other
+    visual sources across collections. By addressing the specific characteristics
+    of fashion-related archival material, it aims to demonstrate how digital approaches
+    can improve access to this heritage, support further research, and open up new
+    possibilities for the study and preservation of Croatian fashion history.
+
+
+    English: Modagram; Croatian fashion history; fashion archives; digital cultural
+    heritage; archival photography.'
