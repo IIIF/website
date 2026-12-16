@@ -19,6 +19,10 @@ As a counterpart to the IIIF in-person Annual Conference, this event is meant  b
 
 This event is guided by the [IIIF Code of Conduct](https://iiif.io/event/conduct).
 
+## Registration
+
+Registration is free through [Eventbrite](https://www.eventbrite.co.uk/e/2005919626601?aff=oddtdtcreator).
+
 
 ## Logistics
 
