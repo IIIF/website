@@ -737,51 +737,10 @@
     itself would be a short demo of what the UV default behavior is, followed by a
     show of how to change the configurable color options and how to update locales
     for a local implementation that may enable more languages than UV currently has
-    defaults for.  '
-- Block: Lightning Talks B
-  Date: '2027-01-28'
-  Time: '13:18:00'
-  Title: 'Interoperable Forensics: Leveraging IIIF Presentation 3.0 and Deep Zoom
-    for Computational Nitrate Film Identification'
-  Presenters: Rachel Gullett, AMIA
-  Abstract: 'Identifying uncataloged early silent film fragments demands micro-level
-    physical scrutiny: matching sub-millimeter edge lettering, camera gate marks,
-    shrinkage variations, and nitrate degradation patterns. Historically, cross-referencing
-    distributed prints required downloading multi-gigabyte master preservation files
-    or settling for compressed streaming previews that wipe out forensic details.
-
-
-    This live demonstration walks through The Celluloid Cipher, an open workflow built
-    around the Danger Standard framework, showing how IIIF Presentation 3.0 and Image
-    APIs convert distributed digital repositories into a unified comparative workspace.
-    Rather than working across isolated repository tabs, the tool pulls high-resolution
-    scans from federated institutions directly into synchronized inspection canvases.
-
-
-    During this session, attendees will see a live demonstration of:
-
-
-    Dynamic Manifest Assembling: Building lightweight IIIF 3.0 manifests on the fly
-    to stage unidentified silent film frame scans alongside verified reference prints
-    on a shared coordinate grid.
-
-
-    Sub-Millimeter Deep Zoom Inspection: Leveraging the IIIF Image API to crop, rotate,
-    and examine native-resolution manufacturer edge codes, latent frame-line markings,
-    and perforation margins without local storage lag.
-
-
-    Spatial Evidence Pinning: Attaching W3C Web Annotations directly to target spatial
-    coordinates (xywh) to log verified forensic matches, physical wear anomalies,
-    and provenance trails across collections.
-
-
-    Geared toward moving image archivists, repository developers, and technical curators,
-    this demo shows how existing IIIF infrastructure can dismantle media storage bottlenecks
-    and establish interoperable, federated workflows for orphan film identification.'
+    defaults for.'
 - Block: Tool Demo B
   Date: '2027-01-27'
-  Time: '14:24:00'
+  Time: '14:20:00'
   Title: Encoding relations between photos
   Presenters: Dustin Freeman, HyperPan
   Abstract: 'For the last year and a half, we have explored ways to map relationships
@@ -801,7 +760,7 @@
     , https://hyperpan-secret.vercel.app/wikimedia/'
 - Block: Tool Demo B
   Date: '2027-01-27'
-  Time: '14:30:00'
+  Time: '14:28:00'
   Title: 'IIIF from the smallest patron: a tour of p3a'
   Presenters: Fabrício Kury. Sparx Group, Inc.
   Abstract: 'p3a is a small art frame that plays open-access museum collections on
@@ -1305,3 +1264,44 @@
 
     English: Modagram; Croatian fashion history; fashion archives; digital cultural
     heritage; archival photography.'
+- Block: Lightning Talks B
+  Date: '2027-01-28'
+  Time: '13:18:00'
+  Title: 'Interoperable Forensics: Leveraging IIIF Presentation 3.0 and Deep Zoom
+    for Computational Nitrate Film Identification'
+  Presenters: Rachel Gullett, AMIA
+  Abstract: 'Identifying uncataloged early silent film fragments demands micro-level
+    physical scrutiny: matching sub-millimeter edge lettering, camera gate marks,
+    shrinkage variations, and nitrate degradation patterns. Historically, cross-referencing
+    distributed prints required downloading multi-gigabyte master preservation files
+    or settling for compressed streaming previews that wipe out forensic details.
+
+
+    This live demonstration walks through The Celluloid Cipher, an open workflow built
+    around the Danger Standard framework, showing how IIIF Presentation 3.0 and Image
+    APIs convert distributed digital repositories into a unified comparative workspace.
+    Rather than working across isolated repository tabs, the tool pulls high-resolution
+    scans from federated institutions directly into synchronized inspection canvases.
+
+
+    During this session, attendees will see a live demonstration of:
+
+
+    Dynamic Manifest Assembling: Building lightweight IIIF 3.0 manifests on the fly
+    to stage unidentified silent film frame scans alongside verified reference prints
+    on a shared coordinate grid.
+
+
+    Sub-Millimeter Deep Zoom Inspection: Leveraging the IIIF Image API to crop, rotate,
+    and examine native-resolution manufacturer edge codes, latent frame-line markings,
+    and perforation margins without local storage lag.
+
+
+    Spatial Evidence Pinning: Attaching W3C Web Annotations directly to target spatial
+    coordinates (xywh) to log verified forensic matches, physical wear anomalies,
+    and provenance trails across collections.
+
+
+    Geared toward moving image archivists, repository developers, and technical curators,
+    this demo shows how existing IIIF infrastructure can dismantle media storage bottlenecks
+    and establish interoperable, federated workflows for orphan film identification.'
